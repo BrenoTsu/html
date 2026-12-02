@@ -1,0 +1,7 @@
+# Vale para todos os robôs
+user agent: *
+Disallow: /admin/
+Disallow: /rascunhos/
+
+#Onde está o mapa do site
+Sitemap: https: https://brenohq28.netlify.app/aula14/barbearia-inicial/projeto-psicologo/sitemap.xml
